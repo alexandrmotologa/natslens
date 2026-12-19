@@ -78,7 +78,7 @@ NATSLens is a single-binary observability studio, consumer lag visualizer, and K
 ## Implementation Phases
 
 - **Phase 1: Project Foundation & Portfolio Sync**
-  - Portfolio registry in `mtlg-site` and `mtlglabs-space`.
+  - Portfolio catalog registration.
   - GitHub repository initialization with 14 topics across 4 dimensions.
   - Go module scaffolding and dependency management.
 
